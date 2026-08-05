@@ -1,49 +1,225 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ar" dir="rtl">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Happy Birthday Alaa</title>
-    <!-- Updated font for the name to Alex Brush for a more elegant cursive look -->
-    <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cinzel:wght@400;700&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
+    <title>إلى أجمل أقداري.. روان ❤️</title>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@300;400;600;800&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div id="loading" class="screen active">
-        <p class="loading-text">For someone special...</p>
+
+    <!-- ✨ Cinematic Loader -->
+    <div id="loader">
+        <div class="loader-heart">❤️</div>
+        <!-- FEATURE 2: SVG Handwriting Animation of "روان" -->
+        <svg class="loader-svg" viewBox="0 0 300 100" xmlns="http://www.w3.org/2000/svg">
+            <text class="svg-text" x="50%" y="75" text-anchor="middle" font-family="Amiri, serif" font-size="72" fill="none"
+                stroke="url(#goldGrad)" stroke-width="1.5">روان</text>
+            <defs>
+                <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" style="stop-color:#c5838e"/>
+                    <stop offset="50%" style="stop-color:#d4a373"/>
+                    <stop offset="100%" style="stop-color:#c5838e"/>
+                </linearGradient>
+            </defs>
+        </svg>
+        <p class="loader-sub">رسالة من القلب..</p>
     </div>
 
-    <div id="celebration-screen" class="screen">
-        <canvas id="particles-canvas"></canvas>
-        
-        <!-- Elegant Image Gallery with placeholders -->
-        <div class="gallery-container">
-            <div class="frame-wrapper fw-1">
-                <div class="chic-frame">
-                    <!-- Replace the src below with the actual image path, e.g., "images/alaa1.jpg" -->
-                    <img src="b2.jpg" alt="Alaa 1">
-                </div>
+    <!-- Parallax Background -->
+    <div class="parallax-bg" id="parallax-bg"></div>
+    <!-- Soft floating elements -->
+    <div id="particles-js"></div>
+
+    <!-- FEATURE 6: Glowing Halo on Title -->
+    <div class="flowing-canvas">
+
+        <!-- Intro -->
+        <div class="content-block text-center" style="margin-top: 5vh;">
+            <div class="halo-wrapper fade-in-scroll visible">
+                <div class="halo-ring"></div>
+                <h1 class="title">إلى أجمل أقداري.. روان 🤍</h1>
             </div>
-            <div class="frame-wrapper fw-2">
-                <div class="chic-frame">
-                    <!-- Replace the src below with the actual image path, e.g., "images/alaa2.jpg" -->
-                    <img src="b3.jpg" alt="Alaa 2">
-                </div>
+            <p class="message fade-in-scroll visible mt-2">منذ أن عرفتكِ، أصبحت الدنيا أجمل وأكثر دفئاً.</p>
+            <div class="scroll-indicator fade-in-scroll visible">
+                <span>اسحبي للأسفل</span>
+                <div class="arrow">↓</div>
             </div>
-            <div class="frame-wrapper fw-3">
-                <div class="chic-frame">
-                    <!-- Replace the src below with the actual image path, e.g., "images/alaa3.jpg" -->
-                    <img src="b1.jpg
-                    " alt="Alaa 3">
+        </div>
+
+        <!-- FEATURE 3: Wave Divider -->
+        <div class="wave-divider">
+            <svg viewBox="0 0 1200 60" preserveAspectRatio="none"><path d="M0,30 C200,60 400,0 600,30 C800,60 1000,0 1200,30 L1200,60 L0,60 Z" fill="rgba(197,131,142,0.07)"/></svg>
+        </div>
+
+        <!-- FEATURE 1: Polaroid Image 1 -->
+        <div class="scattered-wrapper img-right fade-in-scroll reveal-from-right">
+            <div class="polaroid tilt-card" data-tilt>
+                <img src="couple.jpg" class="polaroid-img" alt="روان">
+                <p class="polaroid-caption">أجمل ما في الدنيا ❤️</p>
+            </div>
+        </div>
+
+        <!-- FEATURE 4: Frosted Glass Poem Card -->
+        <div class="content-block mt-spacing text-center">
+            <div class="glass-card poem fade-in-scroll reveal-from-left">
+                <div class="verse">
+                    <span class="part1">إِنّي لَأَنظُرُ في الوُجودِ بِأَسرِهِ</span>
+                    <span class="separator">✧</span>
+                    <span class="part2">لِأَرى الُوُجوهَ فَلا أَرى إِلّاكِ</span>
+                </div>
+                <div class="verse">
+                    <span class="part1">قالوا وَيَخلُقُ أَربَعينَ مُشابِهاً</span>
+                    <span class="separator">✧</span>
+                    <span class="part2">مِن أَربَعينِكِ لا أُريدُ سِواكِ</span>
                 </div>
             </div>
         </div>
 
-        <div class="content">
-            <h2 class="subtitle">Wishing a very</h2>
-            <h1 class="title">Happy Birthday</h1>
-            <h1 class="name">Alaa</h1>
-            <p class="message">May your day be as beautiful and elegant as you are.</p>
+        <!-- Wave Divider 2 -->
+        <div class="wave-divider flip">
+            <svg viewBox="0 0 1200 60" preserveAspectRatio="none"><path d="M0,30 C200,0 400,60 600,30 C800,0 1000,60 1200,30 L1200,60 L0,60 Z" fill="rgba(212,163,115,0.06)"/></svg>
+        </div>
+
+        <!-- FEATURE 1: Polaroid Image 2 (circle) -->
+        <div class="scattered-wrapper img-left fade-in-scroll reveal-from-left">
+            <div class="polaroid polaroid-circle tilt-card" data-tilt>
+                <img src="couple2.jpg" class="polaroid-img circle-img" alt="ذكريات">
+                <p class="polaroid-caption">لحظة لا تُنسى 🌸</p>
+            </div>
+        </div>
+
+        <!-- Frosted Glass Poem 2 -->
+        <div class="content-block mt-spacing text-center">
+            <div class="glass-card poem fade-in-scroll reveal-from-right">
+                <div class="verse">
+                    <span class="part1">هِيَ البَدرُ حُسْناً وَالنِّسَاءُ كَوَاكِبٌ</span>
+                    <span class="separator">✧</span>
+                    <span class="part2">فَشَتَّانَ مَا بَيْنَ الكَوَاكبِ وَالبَدْرِ</span>
+                </div>
+                <div class="verse">
+                    <span class="part1">لَقَدْ فُضِّلَتْ رَوَانُ عَلَى النَّاسِ مِثْلَمَا</span>
+                    <span class="separator">✧</span>
+                    <span class="part2">عَلَى أَلْفِ شَهْرٍ فُضِّلَتْ لَيْلَةُ القَدْرِ</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Wave Divider 3 - Heart shaped -->
+        <div class="heart-divider fade-in-scroll">💝 ✦ 💝 ✦ 💝</div>
+
+        <!-- FEATURE 1: Polaroid Image 3 -->
+        <div class="scattered-wrapper img-center fade-in-scroll reveal-from-bottom">
+            <div class="polaroid tilt-card" data-tilt>
+                <img src="couple3.jpg" class="polaroid-img rounded-img" alt="رقصة">
+                <p class="polaroid-caption">معكِ السعادة ✨</p>
+            </div>
+        </div>
+
+        <!-- Frosted Glass Poem 3 -->
+        <div class="content-block mt-spacing text-center">
+            <div class="glass-card poem fade-in-scroll reveal-from-left">
+                <div class="verse">
+                    <span class="part1">جَاءَ الحَبِيبُ الَّذِي أَهْوَاهُ مِنْ سَفَرٍ</span>
+                    <span class="separator">✧</span>
+                    <span class="part2">وَالشَّمْسُ قَدْ تَرَكَتْ فِي خَدِّهِ أَثَرَا</span>
+                </div>
+                <div class="verse">
+                    <span class="part1">عَجِبْتُ كَيْفَ تَحُلُّ الشَّمْسُ فِي قَمَرٍ</span>
+                    <span class="separator">✧</span>
+                    <span class="part2">وَالشَّمْسُ لَا يَنْبَغِي أَنْ تُدْرِكَ القَمَرَا</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Wave Divider -->
+        <div class="wave-divider">
+            <svg viewBox="0 0 1200 60" preserveAspectRatio="none"><path d="M0,30 C200,60 400,0 600,30 C800,60 1000,0 1200,30 L1200,60 L0,60 Z" fill="rgba(197,131,142,0.07)"/></svg>
+        </div>
+
+        <!-- FEATURE 1: Polaroid Image 4 -->
+        <div class="scattered-wrapper img-left-center fade-in-scroll reveal-from-left">
+            <div class="polaroid tilt-card" data-tilt>
+                <img src="couple4.jpg" class="polaroid-img" alt="غروب">
+                <p class="polaroid-caption">لحظة بيننا 🌅</p>
+            </div>
+        </div>
+
+        <!-- Frosted Glass Poem 4 -->
+        <div class="content-block mt-spacing text-center">
+            <div class="glass-card poem fade-in-scroll reveal-from-right">
+                <div class="verse">
+                    <span class="part1">فَقُلْ لِلْعُيُونِ الرَّامِقَاتِ لِحُسْنِهِ</span>
+                    <span class="separator">✧</span>
+                    <span class="part2">خَفِضِي النَّوَاظِرَ لَا يَفُوتُكِ بَدْرُهَا</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Heart Divider -->
+        <div class="heart-divider fade-in-scroll">🌹 ✦ 🌹 ✦ 🌹</div>
+
+        <!-- FEATURE 1: Polaroid Image 5 (oval) -->
+        <div class="scattered-wrapper img-right-oval fade-in-scroll reveal-from-right">
+            <div class="polaroid polaroid-oval tilt-card" data-tilt>
+                <img src="couple5.jpg" class="polaroid-img oval-img" alt="طبيعة">
+                <p class="polaroid-caption">روحي ترتاح بجانبكِ 🌿</p>
+            </div>
+        </div>
+
+        <!-- Frosted Glass Poem 5 -->
+        <div class="content-block mt-spacing text-center">
+            <div class="glass-card poem fade-in-scroll reveal-from-left">
+                <div class="verse">
+                    <span class="part1">وَمَا كُنْتُ مِمَّنْ يَدْخُلُ العِشْقُ قَلْبَهُ</span>
+                    <span class="separator">✧</span>
+                    <span class="part2">وَلَكِنْ مَنْ يُبْصِرْ جُفُونَكِ يَعْشَقِ</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Wave Divider -->
+        <div class="wave-divider flip">
+            <svg viewBox="0 0 1200 60" preserveAspectRatio="none"><path d="M0,30 C200,0 400,60 600,30 C800,0 1000,60 1200,30 L1200,60 L0,60 Z" fill="rgba(212,163,115,0.06)"/></svg>
+        </div>
+
+        <!-- FEATURE 1: Polaroid Image 6 (wide) -->
+        <div class="scattered-wrapper img-center-large fade-in-scroll reveal-from-bottom">
+            <div class="polaroid polaroid-wide tilt-card" data-tilt>
+                <img src="couple6.jpg" class="polaroid-img wide-img" alt="حب">
+                <p class="polaroid-caption">معكِ اكتملت حياتي 💖</p>
+            </div>
+        </div>
+
+        <!-- Outro -->
+        <div class="content-block text-center mt-spacing" style="margin-bottom: 10vh;">
+            <!-- Secret Envelope -->
+            <div class="envelope-wrapper fade-in-scroll" id="envelope-btn">
+                <div class="envelope">💌</div>
+                <p class="envelope-hint">يوجد رسالة سرية بانتظارك، اضغطي لفتحها</p>
+            </div>
+            <!-- FEATURE 6: Glowing Halo on outro title -->
+            <div class="halo-wrapper fade-in-scroll mt-4">
+                <div class="halo-ring halo-small"></div>
+                <h2 class="title" style="font-size:3.5rem;">إلى الأبد..</h2>
+            </div>
+            <p class="message fade-in-scroll">سنظل معاً كما تتلاقى النجوم في السماء.. أحبكِ اليوم، وغداً، وحتى آخر العمر.</p>
+            <div class="signature fade-in-scroll mt-4">- حبيبك -</div>
+        </div>
+    </div>
+
+    <!-- The Secret Modal Letter -->
+    <div class="modal-overlay" id="secret-modal">
+        <div class="secret-letter">
+            <button class="close-btn" id="close-modal">✖</button>
+            <h2 class="title" style="font-size: 3rem; margin-bottom: 1.5rem;">يا أجمل حاجة حصلتلي ❤️</h2>
+            <div class="letter-content">
+                <p>كنت عايز أقولك شكرًا... شكرًا على وجودك في حياتي، وعلى كل لحظة حلوة عشتها معاكي. وجودك بيفرق معايا أكتر ما تتخيلي، وبيخلّي أي يوم صعب يهون لمجرد إني أكلمك أو أسمع صوتك.</p>
+                <p>بحب فيكي اهتمامك، وضحكتك، وطريقتك اللي بتطمن قلبي من غير ما تعملي أي حاجة. بجد أنا ممتن إن ربنا رزقني بحد زيك.</p>
+                <p>بتمنى أفضل دايمًا سبب في ابتسامتك، وأعوضك عن أي لحظة زعل، وأفضل جنبك في كل خطوة. ربنا يديمك نعمة في حياتي، وما يحرمنيش منك أبدًا.</p>
+                <p>بحبك جدًا... وكل يوم بيعدّي بيخليني أتأكد إن وجودك هو أجمل هدية في حياتي. ❤️</p>
+            </div>
         </div>
     </div>
 
